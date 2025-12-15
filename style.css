@@ -10,7 +10,7 @@
     --success: #28a745;
     --warning: #ffc107;
     --radius: 12px;
-    --shadow: 0 4px 12px rgba(0,0,0,0.05);
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
 }
 
 * {
@@ -31,7 +31,7 @@ body {
     margin: 0 auto;
     min-height: 100vh;
     background: var(--white);
-    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
 }
 
 /* Header */
@@ -78,7 +78,7 @@ body {
 .nav-btn.active {
     background: var(--white);
     color: var(--primary-color);
-    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
 }
 
 /* Main Content */
@@ -96,8 +96,15 @@ body {
 }
 
 @keyframes fadeIn {
-    from { opacity: 0; transform: translateY(5px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 /* Q&A Section */
@@ -134,7 +141,8 @@ body {
 .message.user {
     background: var(--white);
     border: 1px solid var(--border-color);
-    align-self: flex-end; /* Note: Flex direction container needed if we use align-self usually, handled in HTML structure */
+    align-self: flex-end;
+    /* Note: Flex direction container needed if we use align-self usually, handled in HTML structure */
     margin-left: auto;
     border-bottom-right-radius: 2px;
 }
@@ -211,7 +219,7 @@ body {
     font-weight: 500;
 }
 
-.input-group input {
+.input-group>input {
     width: 100%;
     padding: 0.75rem;
     border: 1px solid var(--border-color);
@@ -219,7 +227,7 @@ body {
     transition: border-color 0.2s;
 }
 
-.input-group input:focus {
+.input-group>input:focus {
     border-color: var(--primary-color);
     outline: none;
 }
